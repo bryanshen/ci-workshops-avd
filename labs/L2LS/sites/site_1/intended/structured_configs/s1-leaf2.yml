@@ -6,7 +6,9 @@ aaa_root:
 banners:
   motd: 'You shall not pass. Unless you are authorized. Then you shall pass.
 
-    EOF'
+    EOF
+
+    '
 config_end: true
 daemon_terminattr:
   cvaddrs:
@@ -84,6 +86,15 @@ local_users:
   sha512_password: $6$arista$srfvbOlS0gMSUADPTGUkXohvjfKL5Vp2sIlvizNrHnQt0tETkRdCNlFTYA6dPyedGlR0Q.ssofwBkzHKkl1fH0
   ssh_key: ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDLb23NcTI9hpXk3HuW9bXaCWaKysNkzSRoDI7IeYk29TFvcGOEXBsdq6FRC9K3adC6Adm3TxoZtXYpqHBSI0d2zYDnkq5/o+8J1hp8pujcc0mqEt67afgUT+uFJ7+buzZ5JAN+Z1SnotzWzFiL7TjiuOANI4UL9fF47HCC9wL5aZ9UJWjimmb0gdHMBMQW6HoVTuI4G3FhvGGyPw7BJUYp014DnZH/a6X53Mo+ht6IDgt83MWR85FvpSMcB3x9C7OuPRKVsJdhdJovQJM1t/y/+tAzexfcCcjn7dAl4T4rzkrbChoWSXv8sgDNb5xvR7HGS2OWdk5OWYTVIK4hM7rh
     arista@automation-atd-sydney-31-0aa45f33-eos
+logging:
+  vrfs:
+  - name: default
+    source_interface: Management0
+    hosts:
+    - name: 10.200.0.108
+      protocol: udp
+    - name: 10.200.1.108
+      protocol: udp
 management_api_http:
   enable_https: true
   enable_vrfs:
